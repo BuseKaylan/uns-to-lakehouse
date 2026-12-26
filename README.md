@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/BuseKaylan/uns-to-lakehouse/actions/workflows/tests.yml"><img src="https://github.com/BuseKaylan/uns-to-lakehouse/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
-  <img src="https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white" alt="Python 3.9+">
+  <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/MQTT-Sparkplug%20B-7F77DD" alt="MQTT and Sparkplug B">
   <img src="https://img.shields.io/badge/Apache-Iceberg-5DCAA5" alt="Apache Iceberg">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="Apache 2.0 license"></a>
