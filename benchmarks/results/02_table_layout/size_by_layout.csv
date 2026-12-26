@@ -1,0 +1,5 @@
+layout,rows,columns,all_double_mb,data_mb,bytes_per_reading,null_cells_pct,parquet_footer_kb,iceberg_metadata_kb,reshape_seconds,write_seconds
+Narrow (one row per reading),1158046,12,3.13,2.0,1.73,10.0,3.6,10.9,0.0,0.2
+Wide per machine (column per metric),638619,13,2.48,1.73,1.5,34.9,2.7,11.2,0.4,0.13
+Wide per plant (column per signal),86400,38,3.31,1.82,1.57,63.8,9.8,19.7,0.55,0.08
+"Hybrid (row per machine, map of metrics)",638619,10,5.04,3.74,3.23,12.5,2.8,11.1,0.7,0.2

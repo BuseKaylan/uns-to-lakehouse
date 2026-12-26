@@ -131,7 +131,8 @@ Prefer plain topics? `--mode mqtt` publishes `acme-plant/filling-area/line-2/fil
 | 1 | The missing link in factory data | ✅ published |
 | 2 | Building a Virtual Factory: A Reproducible Testbed for Industrial Data | ✅ published |
 | 3 | From 137 Bytes to 2.7: How Much Space Does Factory Data Really Take? | ✅ published |
-| 4–8 | Table layout, partitioning, small files, throughput, correctness | ⏳ planned |
+| 4 | Narrow, Wide or Hybrid? Choosing a Table Layout for Factory Data | 🔬 code and results ready |
+| 5–8 | Partitioning, small files, throughput, correctness | ⏳ planned |
 | 9–13 | Building the UNS to Iceberg connector | ⏳ planned |
 
 Follow along on [Medium](https://medium.com/@busekaylan).
@@ -142,6 +143,7 @@ Every experiment uses the same config and seed, captures the environment it ran 
 
 ```bash
 make bench-storage     # experiment 01: one day of sensor data as JSON, CSV and Parquet variants
+make bench-layout      # experiment 02: narrow, wide and hybrid tables in Iceberg
 ```
 
 ## Dataset schema
@@ -201,8 +203,9 @@ All commands accept `--config path/to/factory.yaml` before the subcommand.
 - [x] Virtual factory: hierarchy, signals, faults, frozen sensors, outages
 - [x] Outputs: Parquet, UNS JSON, Sparkplug B
 - [x] Experiment 01: storage footprint
+- [x] Experiment 02: table layout (narrow, wide, hybrid) in Iceberg
 - [ ] Lakehouse stack in Docker (MinIO + Iceberg REST catalog)
-- [ ] Experiments 02–06: table layout, partitioning, commit interval, throughput, correctness
+- [ ] Experiments 03–06: partitioning, commit interval, throughput, correctness
 - [ ] UNS to Iceberg connector
 - [ ] Rule engine for downtime events, with backtesting on history
 

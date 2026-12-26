@@ -1,0 +1,17 @@
+query,layout,ms,result_rows,sql_chars
+"Q1 one sensor, one hour",Narrow (one row per reading),7.0,1891,181
+"Q1 one sensor, one hour",Wide per machine (column per metric),4.76,1891,185
+"Q1 one sensor, one hour",Wide per plant (column per signal),2.49,1891,174
+"Q1 one sensor, one hour","Hybrid (row per machine, map of metrics)",29.25,1891,219
+"Q2 one metric, every machine, hourly",Narrow (one row per reading),11.3,144,127
+"Q2 one metric, every machine, hourly",Wide per machine (column per metric),12.67,144,132
+"Q2 one metric, every machine, hourly",Wide per plant (column per signal),7.51,24,274
+"Q2 one metric, every machine, hourly","Hybrid (row per machine, map of metrics)",86.95,144,154
+Q3 machine snapshot at noon,Narrow (one row per reading),10.25,5,209
+Q3 machine snapshot at noon,Wide per machine (column per metric),6.44,1,576
+Q3 machine snapshot at noon,Wide per plant (column per signal),3.18,1,580
+Q3 machine snapshot at noon,"Hybrid (row per machine, map of metrics)",11.2,1,652
+"Q4 two signals side by side, per minute",Narrow (one row per reading),9.4,1440,266
+"Q4 two signals side by side, per minute",Wide per machine (column per metric),6.65,1440,145
+"Q4 two signals side by side, per minute",Wide per plant (column per signal),4.8,1440,132
+"Q4 two signals side by side, per minute","Hybrid (row per machine, map of metrics)",23.89,1440,167

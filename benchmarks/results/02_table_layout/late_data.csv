@@ -1,0 +1,5 @@
+layout,rows,rows_with_late_data,rows_to_rewrite,rows_to_rewrite_pct
+Narrow (one row per reading),1158046,22601,0,0.0
+Wide per machine (column per metric),638619,12043,0,0.0
+Wide per plant (column per signal),86400,4396,4396,5.09
+"Hybrid (row per machine, map of metrics)",638619,12043,0,0.0

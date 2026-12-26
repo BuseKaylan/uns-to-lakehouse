@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "experiment": "02_table_layout",
+    "duration_s": 86400,
+    "seed": 42,
+    "machines": 8,
+    "signals": 37,
+    "published_readings": 1158046,
+    "row_group_rows": 1048576,
+    "repeats": 5,
+    "query_repeats": 25,
+    "environment": {
+      "date_utc": "2026-12-26T09:16:18+00:00",
+      "python": "3.13.18",
+      "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+      "machine": "x86_64",
+      "cpus": 2,
+      "numpy": "2.5.5",
+      "pyarrow": "27.0.0",
+      "duckdb": "2.0.1",
+      "pyiceberg": "0.12.0"
+    }
+  },
+  "results": [
+    {
+      "layout": "Narrow (one row per reading)",
+      "rows": 1158046,
+      "rows_with_late_data": 22601,
+      "rows_to_rewrite": 0,
+      "rows_to_rewrite_pct": 0.0
+    },
+    {
+      "layout": "Wide per machine (column per metric)",
+      "rows": 638619,
+      "rows_with_late_data": 12043,
+      "rows_to_rewrite": 0,
+      "rows_to_rewrite_pct": 0.0
+    },
+    {
+      "layout": "Wide per plant (column per signal)",
+      "rows": 86400,
+      "rows_with_late_data": 4396,
+      "rows_to_rewrite": 4396,
+      "rows_to_rewrite_pct": 5.09
+    },
+    {
+      "layout": "Hybrid (row per machine, map of metrics)",
+      "rows": 638619,
+      "rows_with_late_data": 12043,
+      "rows_to_rewrite": 0,
+      "rows_to_rewrite_pct": 0.0
+    }
+  ]
+}

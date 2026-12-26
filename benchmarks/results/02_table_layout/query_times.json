@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "experiment": "02_table_layout",
+    "duration_s": 86400,
+    "seed": 42,
+    "machines": 8,
+    "signals": 37,
+    "published_readings": 1158046,
+    "row_group_rows": 1048576,
+    "repeats": 5,
+    "query_repeats": 25,
+    "environment": {
+      "date_utc": "2026-12-26T09:16:18+00:00",
+      "python": "3.13.18",
+      "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+      "machine": "x86_64",
+      "cpus": 2,
+      "numpy": "2.5.5",
+      "pyarrow": "27.0.0",
+      "duckdb": "2.0.1",
+      "pyiceberg": "0.12.0"
+    }
+  },
+  "results": [
+    {
+      "query": "Q1 one sensor, one hour",
+      "layout": "Narrow (one row per reading)",
+      "ms": 7.0,
+      "result_rows": 1891,
+      "sql_chars": 181
+    },
+    {
+      "query": "Q1 one sensor, one hour",
+      "layout": "Wide per machine (column per metric)",
+      "ms": 4.76,
+      "result_rows": 1891,
+      "sql_chars": 185
+    },
+    {
+      "query": "Q1 one sensor, one hour",
+      "layout": "Wide per plant (column per signal)",
+      "ms": 2.49,
+      "result_rows": 1891,
+      "sql_chars": 174
+    },
+    {
+      "query": "Q1 one sensor, one hour",
+      "layout": "Hybrid (row per machine, map of metrics)",
+      "ms": 29.25,
+      "result_rows": 1891,
+      "sql_chars": 219
+    },
+    {
+      "query": "Q2 one metric, every machine, hourly",
+      "layout": "Narrow (one row per reading)",
+      "ms": 11.3,
+      "result_rows": 144,
+      "sql_chars": 127
+    },
+    {
+      "query": "Q2 one metric, every machine, hourly",
+      "layout": "Wide per machine (column per metric)",
+      "ms": 12.67,
+      "result_rows": 144,
+      "sql_chars": 132
+    },
+    {
+      "query": "Q2 one metric, every machine, hourly",
+      "layout": "Wide per plant (column per signal)",
+      "ms": 7.51,
+      "result_rows": 24,
+      "sql_chars": 274
+    },
+    {
+      "query": "Q2 one metric, every machine, hourly",
+      "layout": "Hybrid (row per machine, map of metrics)",
+      "ms": 86.95,
+      "result_rows": 144,
+      "sql_chars": 154
+    },
+    {
+      "query": "Q3 machine snapshot at noon",
+      "layout": "Narrow (one row per reading)",
+      "ms": 10.25,
+      "result_rows": 5,
+      "sql_chars": 209
+    },
+    {
+      "query": "Q3 machine snapshot at noon",
+      "layout": "Wide per machine (column per metric)",
+      "ms": 6.44,
+      "result_rows": 1,
+      "sql_chars": 576
+    },
+    {
+      "query": "Q3 machine snapshot at noon",
+      "layout": "Wide per plant (column per signal)",
+      "ms": 3.18,
+      "result_rows": 1,
+      "sql_chars": 580
+    },
+    {
+      "query": "Q3 machine snapshot at noon",
+      "layout": "Hybrid (row per machine, map of metrics)",
+      "ms": 11.2,
+      "result_rows": 1,
+      "sql_chars": 652
+    },
+    {
+      "query": "Q4 two signals side by side, per minute",
+      "layout": "Narrow (one row per reading)",
+      "ms": 9.4,
+      "result_rows": 1440,
+      "sql_chars": 266
+    },
+    {
+      "query": "Q4 two signals side by side, per minute",
+      "layout": "Wide per machine (column per metric)",
+      "ms": 6.65,
+      "result_rows": 1440,
+      "sql_chars": 145
+    },
+    {
+      "query": "Q4 two signals side by side, per minute",
+      "layout": "Wide per plant (column per signal)",
+      "ms": 4.8,
+      "result_rows": 1440,
+      "sql_chars": 132
+    },
+    {
+      "query": "Q4 two signals side by side, per minute",
+      "layout": "Hybrid (row per machine, map of metrics)",
+      "ms": 23.89,
+      "result_rows": 1440,
+      "sql_chars": 167
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "experiment": "02_table_layout",
+    "duration_s": 86400,
+    "seed": 42,
+    "machines": 8,
+    "signals": 37,
+    "published_readings": 1158046,
+    "row_group_rows": 1048576,
+    "repeats": 5,
+    "query_repeats": 25,
+    "environment": {
+      "date_utc": "2026-12-26T09:16:18+00:00",
+      "python": "3.13.18",
+      "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+      "machine": "x86_64",
+      "cpus": 2,
+      "numpy": "2.5.5",
+      "pyarrow": "27.0.0",
+      "duckdb": "2.0.1",
+      "pyiceberg": "0.12.0"
+    }
+  },
+  "results": [
+    {
+      "layout": "Narrow (one row per reading)",
+      "rows": 1158046,
+      "columns": 12,
+      "all_double_mb": 3.13,
+      "data_mb": 2.0,
+      "bytes_per_reading": 1.73,
+      "null_cells_pct": 10.0,
+      "parquet_footer_kb": 3.6,
+      "iceberg_metadata_kb": 10.9,
+      "reshape_seconds": 0.0,
+      "write_seconds": 0.2
+    },
+    {
+      "layout": "Wide per machine (column per metric)",
+      "rows": 638619,
+      "columns": 13,
+      "all_double_mb": 2.48,
+      "data_mb": 1.73,
+      "bytes_per_reading": 1.5,
+      "null_cells_pct": 34.9,
+      "parquet_footer_kb": 2.7,
+      "iceberg_metadata_kb": 11.2,
+      "reshape_seconds": 0.4,
+      "write_seconds": 0.13
+    },
+    {
+      "layout": "Wide per plant (column per signal)",
+      "rows": 86400,
+      "columns": 38,
+      "all_double_mb": 3.31,
+      "data_mb": 1.82,
+      "bytes_per_reading": 1.57,
+      "null_cells_pct": 63.8,
+      "parquet_footer_kb": 9.8,
+      "iceberg_metadata_kb": 19.7,
+      "reshape_seconds": 0.55,
+      "write_seconds": 0.08
+    },
+    {
+      "layout": "Hybrid (row per machine, map of metrics)",
+      "rows": 638619,
+      "columns": 10,
+      "all_double_mb": 5.04,
+      "data_mb": 3.74,
+      "bytes_per_reading": 3.23,
+      "null_cells_pct": 12.5,
+      "parquet_footer_kb": 2.8,
+      "iceberg_metadata_kb": 11.1,
+      "reshape_seconds": 0.7,
+      "write_seconds": 0.2
+    }
+  ]
+}

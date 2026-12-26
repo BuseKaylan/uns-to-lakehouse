@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "experiment": "02_table_layout",
+    "duration_s": 86400,
+    "seed": 42,
+    "machines": 8,
+    "signals": 37,
+    "published_readings": 1158046,
+    "row_group_rows": 1048576,
+    "repeats": 5,
+    "query_repeats": 25,
+    "environment": {
+      "date_utc": "2026-12-26T09:16:18+00:00",
+      "python": "3.13.18",
+      "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+      "machine": "x86_64",
+      "cpus": 2,
+      "numpy": "2.5.5",
+      "pyarrow": "27.0.0",
+      "duckdb": "2.0.1",
+      "pyiceberg": "0.12.0"
+    }
+  },
+  "results": [
+    {
+      "plant_size": "1x",
+      "signals": 37,
+      "layout": "Narrow (one row per reading)",
+      "columns": 12,
+      "rows": 47698,
+      "data_mb": 0.12,
+      "parquet_footer_kb": 2.4,
+      "iceberg_metadata_kb": 10.8,
+      "write_seconds": 0.03,
+      "one_sensor_avg_ms": 1.63
+    },
+    {
+      "plant_size": "1x",
+      "signals": 37,
+      "layout": "Wide per machine (column per metric)",
+      "columns": 13,
+      "rows": 26143,
+      "data_mb": 0.1,
+      "parquet_footer_kb": 2.6,
+      "iceberg_metadata_kb": 11.2,
+      "write_seconds": 0.02,
+      "one_sensor_avg_ms": 1.54
+    },
+    {
+      "plant_size": "1x",
+      "signals": 37,
+      "layout": "Wide per plant (column per signal)",
+      "columns": 38,
+      "rows": 3600,
+      "data_mb": 0.13,
+      "parquet_footer_kb": 9.6,
+      "iceberg_metadata_kb": 19.7,
+      "write_seconds": 0.03,
+      "one_sensor_avg_ms": 1.29
+    },
+    {
+      "plant_size": "10x",
+      "signals": 370,
+      "layout": "Narrow (one row per reading)",
+      "columns": 12,
+      "rows": 476467,
+      "data_mb": 0.99,
+      "parquet_footer_kb": 2.4,
+      "iceberg_metadata_kb": 10.9,
+      "write_seconds": 0.1,
+      "one_sensor_avg_ms": 2.62
+    },
+    {
+      "plant_size": "10x",
+      "signals": 370,
+      "layout": "Wide per machine (column per metric)",
+      "columns": 13,
+      "rows": 263529,
+      "data_mb": 0.77,
+      "parquet_footer_kb": 2.7,
+      "iceberg_metadata_kb": 11.2,
+      "write_seconds": 0.07,
+      "one_sensor_avg_ms": 2.11
+    },
+    {
+      "plant_size": "10x",
+      "signals": 370,
+      "layout": "Wide per plant (column per signal)",
+      "columns": 371,
+      "rows": 3600,
+      "data_mb": 1.28,
+      "parquet_footer_kb": 95.8,
+      "iceberg_metadata_kb": 127.4,
+      "write_seconds": 0.17,
+      "one_sensor_avg_ms": 3.43
+    },
+    {
+      "plant_size": "20x",
+      "signals": 740,
+      "layout": "Narrow (one row per reading)",
+      "columns": 12,
+      "rows": 958670,
+      "data_mb": 1.89,
+      "parquet_footer_kb": 2.4,
+      "iceberg_metadata_kb": 10.9,
+      "write_seconds": 0.18,
+      "one_sensor_avg_ms": 3.4
+    },
+    {
+      "plant_size": "20x",
+      "signals": 740,
+      "layout": "Wide per machine (column per metric)",
+      "columns": 13,
+      "rows": 528589,
+      "data_mb": 1.49,
+      "parquet_footer_kb": 2.7,
+      "iceberg_metadata_kb": 11.2,
+      "write_seconds": 0.11,
+      "one_sensor_avg_ms": 2.98
+    },
+    {
+      "plant_size": "20x",
+      "signals": 740,
+      "layout": "Wide per plant (column per signal)",
+      "columns": 741,
+      "rows": 3600,
+      "data_mb": 2.57,
+      "parquet_footer_kb": 193.1,
+      "iceberg_metadata_kb": 248.8,
+      "write_seconds": 0.33,
+      "one_sensor_avg_ms": 5.75
+    }
+  ]
+}

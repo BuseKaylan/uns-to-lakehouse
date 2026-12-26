@@ -39,3 +39,6 @@ bench-storage:      ## experiment 01: storage footprint of one day of sensor dat
 
 clean:
 	rm -rf data .pytest_cache
+
+bench-layout:       ## experiment 02: narrow, wide and hybrid tables in Iceberg
+	$(BIN)/python benchmarks/table_layout.py --duration 1d

@@ -1,0 +1,5 @@
+layout,schema_change,columns_before,columns_after,data_files_rewritten,seconds
+Narrow (one row per reading),no,12,12,0,0.016
+Wide per machine (column per metric),yes,13,14,0,0.026
+Wide per plant (column per signal),yes,38,39,0,0.038
+"Hybrid (row per machine, map of metrics)",no,10,10,0,0.016
